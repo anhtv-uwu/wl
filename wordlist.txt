@@ -171,29 +171,13 @@ clientaccesspolicy.xml
 *.back.
 *.backup.
 *.rs.bk
-.AppleDB
-.AppleDesktop
-.AppleDouble
 .DS_
-.DocumentRevisions-V100
 .HTF
-.LSOverride
 .Python
-.Spotlight-V100
-.TemporaryItems
-.Trash-
-.Trashes
-.VolumeIcon.icns
-._
 .abstra
-.ahoy.local.example.yml
-.ahoy.local.yml
-.ahoy.yml
 .amplify
 .angular
 .angular-cli.json
-.apdisk
-.artifacts
 .astro
 .aws-sam
 .build
@@ -202,70 +186,34 @@ clientaccesspolicy.xml
 .byebug_history
 .cabal-sandbox
 .cache
-.cache-loader
-.cache/clangd
-.circleci
 .classpath
-.claude
-.claude/settings.local.json
-.codacy.yml
-.com.apple.timemachine.donotpresent
 .config
 .consulo
 .coverage
 .coverage.
-.cvs
 .cxx
 .dart_tool
 .dat
-.data
-.dclintrc
-.ddev
-.ddev/docker-compose.host-docker-internal.yaml
-.ddev/docker-compose.phpmyadmin_norouter.yaml
-.ddev/mautic-preference
-.dev.vars
-.dev.vars.
-.directory
-.direnv
 .dmypy.json
-.docker
-.docker-pryrc
-.docker-pryrc-local
-.dockerignore
 .docusaurus
 .dynamodb
-.editorconfig
 .eggs
 .elixir_ls
-.emdash
 .env*.local
 .env.
-.env.*.local
 .env.development.local
-.env.local.example
-.env.local.php
 .env.production.local
 .env.test.local
 .envrc
 .eslintcache
-.eslintrc.yaml
 .externalNativeBuild
 .firebase
 .firebaserc
-.fleet
 .flutter-plugins
 .flutter-plugins-dependencies
-.fseventsd
-.fuse_hidden
 .fusebox
 .fvm
 .ghc.environment.
-.git
-.gitattributes
-.github
-.gitignore.artifact
-.gitleaks.toml
 .gradle
 .gradletasknamecache
 .grunt
@@ -277,23 +225,17 @@ clientaccesspolicy.xml
 .installed.cfg
 .ipynb_checkpoints
 .kotlin
-.lagoon.yml
 .lock-wscript
-.logs
 .mtj.tmp
 .mvn
 .mvn/timing.properties
 .mypy_cache
-.netlify
-.netrc
 .next
-.nfs
 .ng
 .nitro
 .node_repl_history
 .nox
 .npm
-.npmrc.local
 .nuxt
 .nx
 .nx/cache
@@ -311,14 +253,10 @@ clientaccesspolicy.xml
 .phpunit.cache
 .phpunit.result.cache
 .pixi
-.pnp
 .pnp.
-.pnp.js
 .pnpm-debug.log
 .pnpm-store
 .powenv
-.prettierignore
-.prettierrc.json
 .project
 .pub
 .pub-preload-cache
@@ -335,47 +273,33 @@ clientaccesspolicy.xml
 .rts2_cache_cjs
 .rts2_cache_es
 .rts2_cache_umd
-.rubocop.override.yml
 .ruff_cache
 .runtimeconfig.json
 .rvmrc
 .sass-cache
-.scannerwork
 .scrapy
 .serverless
-.settings
-.smushit-status
-.solargraph.yml
-.sonar-project.properties
 .spyderproject
 .spyproject
 .stack-work
 .streamlit
 .streamlit/secrets.toml
 .stylelintcache
-.stylelintrc.js
 .svelte-kit
-.svn
 .temp
 .tern-port
 .terraform
 .terraform.tfstate.lock.info
 .terraformrc
-.tidelift.yml
+.tmp
 .tox
-.travis.yml
 .turbo
-.twig-cs-fixer.cache
-.twig-cs-fixer.php
-.ty_cache
 .vagrant
 .venv
-.vercel
 .vite
 .vitepress
 .vitepress/cache
 .vitepress/dist
-.vortex
 .vs
 .vscode
 .vscode-test
@@ -385,7 +309,6 @@ clientaccesspolicy.xml
 .webassets-cache
 .webpack
 .widget_preview
-.wrangler
 .yardoc
 .yarn
 .yarn-integrity
@@ -393,77 +316,6 @@ clientaccesspolicy.xml
 .yarn/cache
 .yarn/install-state.gz
 .yarn/unplugged
-.zed
-.zig-cache
-<!-- Bootstrap -->
-<!DOCTYPE html>
-</a>
-</body>
-</code><
-</code></pre>
-</div>
-</h1>
-</head>
-</header>
-</html>
-</main>
-</nav>
-</ul>
-<a class="title-link" href="https://www.yu.edu/yeshiva-college/ug/computer-science">Yeshiva College Computer Science<
-<a class="title-link" href="https://www.yu.edu/yeshiva-college/ug/computer-science">Yeshiva College Computer Science</a>
-<a href="../..
-<a href="../../index.html">
-<body>
-<div class="container content repo-browser">
-<div class="title-text">
-<div id="logo">
-<div id="title">
-<h1>
-<h2>Spring 2023 - B.S. in C.S. Capstone Project<
-<h2>Spring 2023 - B.S. in C.S. Capstone Project</h2>
-<head>
-<header>
-<html lang="en">
-<img src="../..
-<img src="../../YUCSLogo.png" alt="YU CS Logo" width="70">
-<li><a href="../../index.html">Project Archive</a><
-<li><a href="../../index.html">Project Archive</a></li>
-<li><a href="../index.html">Course Description</a><
-<li><a href="../index.html">Course Description</a></li>
-<li><a href="../teams.html">Teams &amp; Projects</a><
-<li><a href="../teams.html">Teams &amp; Projects</a></li>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-<link rel="stylesheet" href="../..
-<link rel="stylesheet" href="../../style.css">
-<main>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Archived repository YCCS-DS-Capstone-Group-A
-<meta name="description" content="Archived repository YCCS-DS-Capstone-Group-A/docker-compose-generator from the 2023 Y.C. C.S. capstone">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:description" content="Archived repository YCCS-DS-Capstone-Group-A
-<meta property="og:description" content="Archived repository YCCS-DS-Capstone-Group-A/docker-compose-generator from the 2023 Y.C. C.S. capstone">
-<meta property="og:image" content="https://yeshiva-university-cs.github.io/capstone
-<meta property="og:image" content="https://yeshiva-university-cs.github.io/capstone/preview-logo.png">
-<meta property="og:title" content="docker-compose-generator · 2023 Capstone Archive">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://yeshiva-university-cs.github.io/capstone
-<meta property="og:url" content="https://yeshiva-university-cs.github.io/capstone/">
-<nav id="navbar">
-<p class="archive-notice">Archived copy of <code>YCCS-DS-Capstone-Group-A/docker-compose-generator</code>, commit <code>73f50dbe91aa</code>. Credentials and personal email addresses were redacted and build output was left out (<a href="ARCHIVE-NOTE.md.html">archive note</a>).<
-<p class="archive-notice">Archived copy of <code>YCCS-DS-Capstone-Group-A/docker-compose-generator</code>, commit <code>73f50dbe91aa</code>. Credentials and personal email addresses were redacted and build output was left out (<a href="ARCHIVE-NOTE.md.html">archive note</a>).</p>
-<p class="breadcrumbs"><a href="../index.html">2023 archive</a> / <a href="index.html">docker-compose-generator</a> / <span>.gitignore</span><
-<p class="breadcrumbs"><a href="../index.html">2023 archive</a> / <a href="index.html">docker-compose-generator</a> / <span>.gitignore</span></p>
-<p class="file-actions">28 lines · 300 B · <a href=".gitignore">View raw file</a><
-<p class="file-actions">28 lines · 300 B · <a href=".gitignore">View raw file</a></p>
-<pre class="code-view"><code>*.yml
-<script src="../../main.js"><
-<script src="../../main.js"></script>
-<title>docker-compose-generator · 2023 Capstone Archive<
-<title>docker-compose-generator · 2023 Capstone Archive</title>
-<ul>
-AGENTS.md
 Binaries
 Build/Android
 Build/Android/res
@@ -471,50 +323,31 @@ Build/Android/res/*
 Build/IOS
 Build/IOS/Resources
 Build/IOS/Resources/Graphics
-CLAUDE.local.md
-CLAUDE.md
-CMakeUserPresets.json
-CODE_OF_CONDUCT.md
-CONTRIBUTING.md
 Cargo.lock
 Carthage
 Carthage/Build
 DerivedDataCache
-Desktop.ini
 ENV
 Entity
 Entity/*~
 ExportedObj
 Flutter
 Flutter/ephemeral
-Gemfile.local
-Gemfile.local.lock
 Homestead.json
 Homestead.yaml
-Icon
-Icon?
 InstalledFiles
 Intermediate
-LICENSE
 MANIFEST
-Network Trash Folder
 PATCH_*.sh
-PHP_errors.log
 Plugins/*
 Plugins/*/Binaries
 Plugins/*/Intermediate
 PluginsBinaries
 PluginsIntermediate
 Pods
-README.dist.md
-README.md
-REVISION
-SECURITY.md
 Saved
 SourceArt*.png
 SourceArt*.tga
-Temporary Items
-Thumbs.db
 [Aa]ssets/Plugins/Editor
 [Aa]ssets/Plugins/Editor/JetBrains
 [Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*
@@ -531,13 +364,10 @@ Thumbs.db
 [Rr]ecordings
 [Tt]emp
 [Uu]ser[Ss]ettings
-__debug_bin
 __marimo__
 __pycache__
 __pypackages__
 _build
-_site
-_wpeprivate
 _yardoc
 activemq-data
 amplify/team-provider-info.json
@@ -549,7 +379,6 @@ android/gradlew.bat
 android/key.properties
 android/local.properties
 androidGeneratedPluginRegistrant.java
-apc.php
 app
 app*.js
 app*.js.map
@@ -557,42 +386,25 @@ app.*.symbols
 app/Config
 app/Config/core.php
 app/Config/database.php
-app/bootstrap
 app/bootstrap.php
 app/bootstrap.php.cache
-app/bundles/CoreBundle/Assets
-app/bundles/CoreBundle/Assets/pictograms
+app/bower_components
 app/cache
-app/config/config_local.php
-app/config/local*.php
 app/config/parameters.ini
 app/config/parameters.yml
-app/config/parameters_defaults.php
-app/config/paths_local.php
-app/console
 app/etc
 app/etc/local.xml
 app/logs
 app/phpunit.xml
 app/spool
 app/storage
-app/tests.bootstrap
 app/tmp
-assets
-assets/build
-assets/ckeditor
-assets/ckeditor/build
 auth.json
-behat.php
 bin
-bin/.phpunit
 bin/cache
-bin/ci
-bin/dev
 bin/internal
 bin/internal/bootstrap.bat
 bin/internal/bootstrap.sh
-bin/ldap
 bin/mingit
 bootstrap
 bootstrap/cache
@@ -602,24 +414,16 @@ bower_components
 build-iPhoneOS
 build-iPhoneSimulator
 build/Release
-build/coverage
-build/packages
-build/packaging
 buildNumber.properties
-bundles
+buildcache
 cabal-dev
 cabal.project.local
 cabal.project.local~
 cabal.sandbox.config
 captures
 capybara-*.html
-cdaelerybeat-schedule.db
 celerybeat-schedule
 celerybeat.pid
-cmake-build-
-compile_commands.json
-compose.override.yaml
-compose.override.yml
 composer
 composer.phar
 conda-meta
@@ -636,14 +440,12 @@ connect.lock
 cover
 coverage
 coverage.html
-coverage.out
 coverage.txt
 coverage.xml
 crash.*.log
 crash.log
 crashlytics-build.properties
 cython_debug
-data
 database.sqlite
 db
 db.sqlite3
@@ -653,7 +455,6 @@ db.sqlite3-wal
 db/*.sqlite3
 db/*.sqlite3-[0-9]
 db/*.sqlite3-journal
-db_cache_
 dependency-reduced-pom.xml
 deploymentTargetDropDown.xml
 deps
@@ -675,80 +476,42 @@ dev/integration_testsxcuserdata
 dev/tests
 dev/tests/functional
 develop-eggs
-development.test.py
 dist
 dist-
-dist-newstyle
+dist-ssr
 dmypy.json
 doc
 doc/api
-docker
-docker-compose.dev.yaml
-docker-compose.dev.yml
-docker-compose.override.yaml
-docker-compose.override.yml
-docker-compose.prod.yml
-docker-proj.zip
-docker/psql-exec
-docker/run-p
-docker/run-q
 docs
 docs/_book
 docs/_build
-docs/plans
-docs/plans/regroups
 downloads
 drupal
 drupal.phar
 drush
 drush.phar
-dump.rdb
 e2e
 e2e/*.js
 e2e/*.map
 e2e/test-output
 eggs
-ehthumbs.db
-env-sample.php
 env.bak
-env.php
 erl_crash.dump
-error_log
-eslint.config.mjs
-etc
-etc/*.crt
-etc/*.csr
-etc/*.htpasswd
-etc/*.ini
-etc/*.kdbx
-example.json
 fastlane
 fastlane/Preview.html
 fastlane/report.xml
 fastlane/screenshots*.png
 fastlane/test_output
-fixturesSQL_minimal.sql
 flutter_*.png
 gen-external-apklibs
 generated_plugin_registrant.dart
-gherkinlint.json
 go.work
 go.work.sum
 gradle-app.setting
 hs_err_pid
-htdocs
-htdocs/download
-htdocs/owee
-htdocs/plaetjes
-htdocs/tools
-htdocs/tools/alphabanner
 htmlcov
-id_ed25519
-id_rsa
 index.php
 instance
-integrity="sha384-EVSTQN3
-integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 ios
 ios*.mode1v3
 ios*.mode2v3
@@ -781,10 +544,7 @@ iosPods
 iosprofile
 iosxcuserdata
 ipython_config.py
-jest.config.js
 jspm_packages
-key.pem
-kubeconfig
 lerna-debug.log
 lib
 lib-cov
@@ -792,14 +552,12 @@ lib/bundler
 lib/bundler/man
 lib64
 libpeerconnection.log
-licenc.txt
 license.txt
 linked_*.ds
 linux/flutter
 linux/flutter/generated_plugin_registrant.cc
 linux/flutter/generated_plugin_registrant.h
 linux/flutter/generated_plugins.cmake
-local-xdebuginfo.php
 local.properties
 local_settings.py
 log
@@ -810,45 +568,20 @@ macos/Flutter/ephemeral
 marimo
 marimo/_lsp
 marimo/_static
-mcp-server-config.json
 media
-media/assets
-media/bundles
-media/css
-media/css/app.css
-media/css/libraries.css
-media/css/mediaelementplayer.min.css
-media/css/modal.min.css
-media/css/offline.css
 media/customer
-media/dashboards
 media/dhl
 media/downloadable
-media/files
-media/images
-media/js
-media/js/app.js
-media/js/froogaloop.min.js
-media/js/jquery.min.js
-media/js/libraries.js
-media/js/mautic-form.js
-media/libraries
-media/libraries/ckeditor
 media/xmlconnect
 media/xmlconnect/custom
 media/xmlconnect/original
 media/xmlconnect/system
 misc.xml
 mnesia
-mockup
 mutants.out
-next-env.d.ts
-nimblecache
-nimcache
 node_modules
 nosetests.xml
 npm-debug.log
-olvasdel.html
 out
 out-tsc
 output
@@ -857,20 +590,10 @@ output.json
 override.tf
 override.tf.json
 package
-package-audit.jsonc
 packages
 packages/flutter
 packages/flutter/coverage
 parts
-patches
-patches.lock.json
-php_error.log
-phpcs.xml
-phpstan-baseline.neon
-phpstan.dist.neon
-phpstan.neon
-phpstan.neon.dist
-phpunit.init.php
 phpunit.xml
 pickle-email-*.html
 pids
@@ -878,22 +601,14 @@ pip-delete-this-directory.txt
 pip-log.txt
 pkg
 playground.xcworkspace
-playwright-report
-plugins
 pnpm-debug.log
 poetry.toml
 pom.xml.next
 pom.xml.releaseBackup
 pom.xml.tag
 pom.xml.versionsBackup
-postcss.config.js
-privkey*.pem
 profile.cov
 profile_default
-proxy
-proxy/data
-proxy/letsencrypt
-psalm.xml
 psd
 public
 public/assets
@@ -913,70 +628,44 @@ rabbitmq
 rabbitmq-data
 rdoc
 readme.html
-rector.php
-regroup
 release.properties
 render.experimental.xml
-renovate.json
 replay_pid
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 rerun.txt
 robo
 robo.phar
-robots.txt
 rustc-ice-*.txt
-saml_default.crt
-saml_default.key
 sdist
-secrets
 secrets.json
 secrets.yaml
 secrets.yml
-server
-sessie
 share
 share/python-wheels
 shell
 shell/.htaccess
 site
-sitemap.xml
-sitemap.xml.gz
 sketch
 spec
 spec/examples.txt
 spec/reports
 spec/tmp
-sql
-start.sh
-static
-static/companies.bson
-static/companies.json
 storage
 storage/*.key
 storage/app
 storage/framework
 storage/logs
 storage/pail
-supabase
-supabase/.branches
-supabase/.temp
 sysinfo.txt
-tags
-tags.lock
-tags.temp
 target
 temp
 tempCodeRunnerFile.py
 terraform.rc
 terraform.tfstate.backup
 test
-test-results
 test/tmp
 test/version_tmp
 testem.log
-tests
-tests*.sql
-themes
 thumb
 timeline.xctimeline
 tmp
@@ -986,27 +675,16 @@ tmp/cache/persistent
 tmp/cache/views
 tmp/sessions
 tmp/tests
-translations
-tslint.json
 typings
 unlinked.ds
 unlinked_spec.ds
-upgrade
-upgrade_errors.txt
 var
-var/bootstrap
 var/bootstrap.php.cache
 var/cache
-var/dart-sass
-var/import
 var/log
 var/logs
 var/package
-var/phpstan-cache
-var/sass
 var/sessions
-var/spool
-var/tmp
 vendor
 vendor/assets
 vendor/assets/bower_components
@@ -1015,7 +693,6 @@ vendors
 venv
 venv.bak
 version
-vite.config.*.timestamp-
 vite.config.js.timestamp-
 vite.config.ts.timestamp-
 web
@@ -1055,119 +732,43 @@ web/sites/*/files-private
 web/sites/*/files-public
 web/sites/*/private
 web/sites/*/public
-web/sites/*/services.local.yml
-web/sites/*/settings.local.php
 web/sites/*/tmp
 web/sites/*/translations
 web/sites/README.txt
-web/sites/default
-web/sites/default/default.services.local.yml
-web/sites/default/default.settings.local.php
-web/sites/default/example.services.local.yml
-web/sites/default/example.settings.local.php
 web/sites/development.services.yml
 web/sites/example.settings.local.php
 web/sites/example.sites.php
-web/sites/simpletest
 web/themes
 web/themes/README.txt
 web/themes/contrib
-web/themes/custom/your_site_theme
-web/themes/custom/your_site_theme/eslint.config.mjs
-web/themes/custom/your_site_theme/fonts
-web/themes/custom/your_site_theme/images
-web/themes/custom/your_site_theme/js
-web/themes/custom/your_site_theme/package-audit.jsonc
-web/themes/custom/your_site_theme/package-lock.json
-web/themes/custom/your_site_theme/package.json
-web/themes/custom/your_site_theme/postcss.config.js
-web/themes/custom/your_site_theme/scss
-web/themes/custom/your_site_theme/storybook-static
-web/themesnode_modules
 web/update.php
 web/uploads
 web/vendor
 web/web.config
 web_modules
-whale-project.code-workspace
 wheels
 windows/flutter
 windows/flutter/generated_plugin_registrant.cc
 windows/flutter/generated_plugin_registrant.h
 windows/flutter/generated_plugins.cmake
 wp-*.php
-wp-activate.php
 wp-admin
-wp-admin/error_log
-wp-app.php
-wp-blog-header.php
-wp-cli
-wp-comments-post.php
-wp-config-local.php
-wp-config-sample.php
 wp-content
-wp-content/*.php
-wp-content/advanced-cache.php
-wp-content/backup-db
-wp-content/backups
-wp-content/blogs.dir
-wp-content/cache
-wp-content/cache*.css
-wp-content/cache*.css.gz
-wp-content/cache*.html
-wp-content/cache*.html.gz
-wp-content/cache*.js
-wp-content/cache*.js.gz
-wp-content/cache/supercache
-wp-content/db.php
-wp-content/debug.log
 wp-content/index.php
 wp-content/languages
-wp-content/mu-plugins
-wp-content/mu-plugins/limit-login-attempts
-wp-content/mu-plugins/mu-plugin.php
-wp-content/mu-plugins/slt-force-strong-passwords.php
-wp-content/mu-plugins/wpengine-common
-wp-content/mysql.sql
-wp-content/object-cache.php
 wp-content/plugins
 wp-content/plugins/hello.php
 wp-content/plugins/index.php
-wp-content/plugins/si-captcha-for-wordpress/captcha
-wp-content/plugins/si-captcha-for-wordpress/captcha/cache
-wp-content/sunrise.php
 wp-content/themes
-wp-content/themes/THEME-NAME
 wp-content/themes/index.php
-wp-content/themes/sage10
-wp-content/themes/sage10/.husky
-wp-content/themes/sage11
-wp-content/themes/sage11/.husky
 wp-content/themes/twenty
-wp-content/upgrade
 wp-content/uploads
-wp-content/uploads*.jpg
-wp-content/uploads*.png
-wp-content/w3tc-config
-wp-content/wflogs
-wp-content/wp-cache-config.php
-wp-content/wpbackitup
-wp-cron.php
 wp-includes
-wp-links-opml.php
-wp-load.php
-wp-login.php
-wp-mail.php
-wp-settings.php
-wp-signup.php
-wp-trackback.php
 xcuserdata
 xmlrpc.php
 yarn-debug.log
 yarn-error.log
-zig-cache
-zig-out
-{{.ProjectName}}
+~$*.xlsx
 !.gitignore
 !.htaccess
 !.htpasswd
@@ -1179,6 +780,10 @@ zig-out
 .adm
 .admin
 .adminer.php.swp
+.apdisk
+.AppleDB
+.AppleDesktop
+.AppleDouble
 .Backup
 .bak
 .bash_history
@@ -1222,11 +827,15 @@ zig-out
 .cproject
 .cshrc
 .CSV
+.CVS
 .cvsignore
 .deployignore
 .dev/
+.directory
+.dockerignore
 .dump
 .eclipse
+.editorconfig
 .elasticbeanstalk/
 .elb
 .elc
@@ -1257,12 +866,14 @@ zig-out
 .ftppass
 .ftpquota
 .gem
+.git
 .git-rewrite/
 .git/
 .git/logs/
 .git/logs/refs
 .git2/
 .git_release
+.gitattributes
 .gitconfig
 .gitignore.swp
 .gitignore_global
@@ -1364,6 +975,7 @@ zig-out
 .log
 .login
 .login_conf
+.LSOverride
 .lynx_cookies
 .magentointel-cache/
 .mail_aliases
@@ -1387,6 +999,7 @@ zig-out
 .mwsql_history
 .mysql_history
 .nbproject/
+.netrc
 .netrwhist
 .nodelete
 .npmignore
@@ -1442,6 +1055,7 @@ zig-out
 .scrutinizer.yml
 .selected_editor
 .sencha/
+.settings
 .settings.php.swp
 .settings/
 .settings/.jsdtscope
@@ -1455,6 +1069,7 @@ zig-out
 .shrc
 .simplecov
 .sln
+.smushit-status
 .spamassassin
 .sql
 .sql.bz2
@@ -1558,6 +1173,7 @@ zig-out
 .subversion
 .sucuriquarantine/
 .sunw
+.svn
 .svn/
 .svnignore
 .sw
@@ -1575,10 +1191,11 @@ zig-out
 .tar.gz
 .tgitconfig
 .thumbs
-.tmp
 .tmproj
 .transients_purge.log
 .Trash
+.Trashes
+.travis.yml
 .tx/
 .user.ini
 .vacation.cache
@@ -1826,6 +1443,7 @@ apache/logs/access_log
 apache/logs/error.log
 apache/logs/error_log
 apc-nrp.php
+apc.php
 apc/apc.php
 apc/index.php
 api/
@@ -2062,6 +1680,7 @@ ckeditor/ckfinder/core/connector/php/connector.php
 ckfinder/ckfinder.html
 classes/adodb/server.php
 classes/cookie.txt
+CLAUDE.md
 cleanup.log
 cliente/downloads/h4xor.php
 clients.mdb
@@ -2179,6 +1798,7 @@ console/
 console/base/config.json
 console/payments/config.json
 content/debug.log
+CONTRIBUTING.md
 contributors.txt
 controlpanel.php
 COPYING
@@ -2293,6 +1913,7 @@ demo/sql/index.jsp
 deploy
 deploy.rb
 Descript.ion
+Desktop.ini
 desktop/index_framed.htm
 dev.php
 dev/
@@ -2323,6 +1944,7 @@ dump.inc.old
 dump.log
 dump.old
 dump.rar
+dump.rdb
 dump.sql
 dump.sql.old
 dump.sqlite
@@ -2349,6 +1971,7 @@ editor/stats/
 editor/tiny_mce/
 editor/tinymce/
 editors/FCKeditor
+ehthumbs.db
 elfinder/elfinder.php
 elim/blist.xml
 emul.js
@@ -2365,6 +1988,7 @@ error.log
 error.log.0
 error.txt
 error/
+error_log
 error_log.gz
 error_log.txt
 errorlog
@@ -2516,6 +2140,7 @@ i.txt
 i.zip
 id_dsa
 id_dsa.ppk
+id_rsa
 images/c99.php
 images/Sym.php
 import.php
@@ -2880,8 +2505,10 @@ php4.ini
 php5.fcgi
 php5.ini
 php_cli_errors.log
+php_error.log
 php_error_log
 php_errorlog
+php_errors.log
 php_info.php
 phpadmin/
 phpadminmy/
@@ -3063,6 +2690,7 @@ proftpdpasswd
 project.pbxproj
 project.xml
 propel.ini
+proxy
 prv/
 public/spaw2/dialogs/dialog.php
 publication_list.xml
@@ -3087,6 +2715,7 @@ Read_Me.txt
 readfile
 README
 README.htm
+README.md
 README.txt
 recentservers.xml
 redirect
@@ -3304,7 +2933,9 @@ test9.php
 test_
 test_ip.php
 testing
+tests
 tests/phpunit_report.xml
+Thumbs.db
 tiny_mce/
 tiny_mce/plugins/filemanager/examples.html
 tiny_mce/plugins/imagemanager/pages/im/index.html
@@ -3357,6 +2988,7 @@ unattend.txt
 up.php
 UPDATE.txt
 updates
+UPGRADE
 upgrade.php
 UPGRADE.txt
 upl.php
@@ -3488,6 +3120,7 @@ wp-config.save
 wp-config.swp
 wp-content/backup-db/
 wp-content/backups/
+wp-content/debug.log
 wp-content/plugins/akismet/admin.php
 wp-content/plugins/akismet/akismet.php
 wp-content/plugins/count-per-day/js/yc/d00.php
@@ -4004,6 +3637,7 @@ _vti_pvt/
 _vti_pvt/service.pwt
 _vti_pvt/users.pwt
 _wl_cls_gen.jar
+_wpeprivate
 _wpeprivate/
 _wpeprivate/config.json
 _yardoc/
@@ -4686,6 +4320,7 @@ classes/
 classes_gen
 classic.json
 classic.jsonp
+CLAUDE.local.md
 cli/
 client.ovpn
 client_.ovpn
@@ -4720,6 +4355,7 @@ command.php
 common/
 compass.rb
 compile
+compile_commands.json
 components/
 composer-bx.json
 conditions
@@ -5071,6 +4707,7 @@ error_import
 errorPages
 errors.asp
 errors.tpl
+etc
 etc/
 etc/lib/pChart2/examples/imageMap/index.php
 etcd-apiserver-client.key
@@ -5232,6 +4869,7 @@ houtai/
 houtai/admin.asp
 hpwebjetadmin/
 hs_err_pid.log
+htdocs
 htdocs.zip
 html.tar
 html.tar.bz2
@@ -5365,6 +5003,7 @@ kafka/
 kairosdb/
 karma.conf.js
 kcfinder/
+key.pem
 keys.json
 kibana/
 known_tokens.csv
@@ -5397,6 +5036,7 @@ lib/bundler/man/
 lib64/
 libraries/
 librepag.log
+LICENSE
 license.md
 license.php
 license_key.php
@@ -5886,6 +5526,7 @@ play-stash
 player.swf
 playground
 plugin.xml
+plugins
 plugins/
 pm_to_blib
 pma-old/index.php
@@ -6002,6 +5643,7 @@ resume.json
 rgs/
 rgsclients/
 robot.txt
+robots.txt
 robots.txt.dist
 root
 root/
@@ -6039,6 +5681,7 @@ selenium/
 sendgrid.env
 sensu/
 sentry/
+Server
 server.cert
 server.config.yaml
 server.js
@@ -6174,6 +5817,7 @@ stage_deploy_prod.sh
 stamp-h1
 staradmin/
 start.html
+start.sh
 startServer.log
 startup.cfg
 startup.sh
@@ -6252,6 +5896,7 @@ system/storage/
 system_administration/
 SystemErr.log
 SystemOut.log
+tags
 tar.php
 target/
 tasks/
@@ -6286,6 +5931,7 @@ TestResult.xml
 tests/
 texinfo.tex
 textpattern/
+themes
 themes/
 themes/default/htdocs/flash/ZeroClipboard.swf
 Thorfile
@@ -6506,6 +6152,7 @@ workspace/uploads/
 wp-admin/
 wp-admin/install.php
 wp-cli.yml
+wp-config-sample.php
 wp-config.php.zip
 wp-content/
 wp-content/blogs.dir/
@@ -6519,6 +6166,7 @@ wp-includes/
 wp-includes/rss-functions.php
 wp-json/
 wp-json/wp/v2/users/
+wp-login.php
 wp-login/
 wp/
 wp/wp-login.php
@@ -6653,6 +6301,7 @@ zipkin/
 .clog.toml
 .coafile
 .cocoadocs.yml
+.codacy.yml
 .codecov.yml
 .codefresh/codefresh.yml
 .codeship.yaml
@@ -6702,6 +6351,7 @@ zipkin/
 .divzero.log
 .do
 .doc
+.docker
 .docker/
 .docker/.env
 .docker/laravel/app/.env
@@ -6731,6 +6381,7 @@ zipkin/
 .env.travis
 .envs
 .env~
+.eslintrc.yaml
 .eslintrc.yml
 .esmtprc
 .evg.yml
@@ -6757,8 +6408,10 @@ zipkin/
 .forktree.log
 .formatter.exs
 .frlog
+.fseventsd
 .ftpconfig
 .functions
+.fuse_hidden
 .fusebox/
 .gdbinit
 .gem/credentials
@@ -6927,6 +6580,7 @@ zipkin/
 .name
 .nb-gradle/
 .nbgrader.log
+.nfs
 .ngrok2/ngrok.yml
 .ninja_deps
 .ninja_log
@@ -6981,6 +6635,7 @@ zipkin/
 .poggit.yml
 .powrc
 .precomp
+.prettierignore
 .prettierrc
 .prettierrc.toml
 .prettierrc.yaml
@@ -7078,6 +6733,7 @@ zipkin/
 .tcshrc
 .teamcity/settings.kts
 .templates/
+.temporaryitems
 .tern-project
 .terraform.d/checkpoint_cache
 .terraform.d/checkpoint_signature
@@ -7884,6 +7540,7 @@ asp/
 aspnet_client
 aspnet_files/
 asps/
+assets
 assets/file
 astroadmin
 asynchbeans/
@@ -8207,6 +7864,7 @@ dadmin
 dasbhoard/
 dashboard/
 dat
+data
 data/autosuggest
 datasource
 DateServlet
@@ -8511,6 +8169,7 @@ ibm_security_logout
 IBMDefaultErrorReporter
 IBMWebAS
 ice_admin
+icon
 icons
 iconset
 IdentityGuardSelfService/
@@ -9194,6 +8853,7 @@ scripts/tools/newdsn.exe
 sdk/
 sdzxadmin
 secretadmin
+secrets
 section
 secure
 secure/downloadFile/
@@ -9321,6 +8981,7 @@ sponsors
 spool
 sports
 spring
+sql
 sqli/
 sqlmanager
 sqlnet
@@ -9339,6 +9000,7 @@ staff
 staffadmin
 staging
 start
+static
 Statistik/
 status
 status/selfDiscovered/status
@@ -13810,6 +13472,7 @@ wp-content/dbdump.sql
 wp-content/dump.sql
 wp-content/fullbackup.sql
 wp-content/fullwebsite.sql
+wp-content/mysql.sql
 wp-content/site.sql
 wp-content/uploads/data.sql
 wp-content/uploads/database.sql
@@ -18070,6 +17733,7 @@ f___admin
 .log.0
 .log.new
 .log2
+.logs
 .lst
 .mail
 .mailsubdom
@@ -22053,6 +21717,7 @@ _nodes/stats
 _notary_server
 _profiler/
 _profiler/phpinfo
+_site
 _something_.cfm
 _stats
 _status
@@ -22215,6 +21880,9 @@ destination
 dev2local.sh
 django/settings.py
 docker-cloud.yml
+docker-compose.dev.yml
+docker-compose.override.yml
+docker-compose.prod.yml
 docker-compose.production.yml
 docker-compose.staging.yml
 elocker_old/storage/
@@ -22338,6 +22006,7 @@ pg_stat_bgwriter
 pg_stat_replication
 php-fpm.conf
 php-opcache-status/
+phpstan.neon
 plesk-stat/
 pluginManager
 plugins/servlet/gadgets/makeRequest?url=https
@@ -22748,6 +22417,7 @@ wordpress
 newposts
 stylesheets
 contrib
+translations
 www
 messages
 avatar
@@ -24959,6 +24629,7 @@ joe
 last
 lb
 lk
+mockup
 nieuwsbrief
 ofertas
 one
@@ -25685,6 +25356,7 @@ ot
 oto
 parse
 passwort
+patches
 patterns
 photoshop
 pollstart
@@ -27445,6 +27117,7 @@ simpleLogin
 single_pages
 sink
 site-map
+sitemap.xml
 skel
 skin1
 skin1_original
@@ -35663,6 +35336,7 @@ resources5
 resp
 reuters
 revised
+revision
 rezervace
 rfibs
 rg
@@ -39868,6 +39542,7 @@ checkoutreview.aspx
 clickout.aspx
 editaddress.aspx
 setlocale.aspx
+wp-trackback.php
 remove.aspx
 selectaddress.aspx
 setcurrency.aspx
@@ -39941,6 +39616,7 @@ sendthread.php
 connect.php
 myaccount.asp
 products.php
+wp-settings.php
 products_new.php
 .
 zoom.php
@@ -39954,9 +39630,11 @@ paypal_notify.php
 Register.asp
 WishList.asp
 picturecomment.php
+wp-app.php
 wp-rss.php
 wp-rss2.php
 Terms_privacy.asp
+wp-mail.php
 group_inlinemod.php
 order-detail.aspx
 sitemap.html
@@ -39968,6 +39646,7 @@ about.html
 custom.css.aspx
 jump.php
 PlaceOrder.asp
+wp-cron.php
 remote.php
 wp-rdf.php
 goto.php
@@ -39998,6 +39677,7 @@ wp-feed.php
 finishorder.php
 contact-us.html
 picture.php
+wp-blog-header.php
 checkout_iclear.php
 privacy.htm
 contact_bean.php
@@ -40009,6 +39689,7 @@ banner.php
 postreview.php
 productimage.php
 specials.php
+wp-links-opml.php
 search.cfm
 basket.php
 contact-form.php
@@ -40159,6 +39840,7 @@ thankyou.htm
 blog_ajax.php
 blog_usercp.php
 rssarticle.php
+sitemap.xml.gz
 blog_report.php
 contact.cfm
 preview.php
@@ -40334,6 +40016,7 @@ popup_magnifier.php
 results.aspx
 switch.php
 vbseo.php
+wp-load.php
 2.html
 401.htm
 backend.php
@@ -40544,6 +40227,7 @@ pollbooth.php
 result.php
 start.php
 thumb.php
+wp-signup.php
 FirmConnect.aspx
 Smarty-2.6.9
 docEdit.aspx
@@ -40932,6 +40616,7 @@ tiki-print.php
 top.asp
 unsuccessful.html
 wlwmanifest.xml
+wp-activate.php
 wp-admin.php
 xoport.php
 11.html
@@ -46024,6 +45709,7 @@ zz-error.php
 .Archived
 .archive
 .avi
+.data
 .domains
 .trellix
 .wav
